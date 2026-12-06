@@ -1,0 +1,76 @@
+.navbar {
+  background: var(--mantine-color-brand-9);
+  border-right: none;
+  color: #fff;
+
+  @mixin dark {
+    background: var(--mantine-color-dark-8);
+    border-right: 1px solid var(--mantine-color-dark-5);
+  }
+}
+
+.user {
+  padding: var(--mantine-spacing-lg);
+  border-bottom: 1px solid rgba(177, 218, 231, 0.14);
+}
+.userRole {
+  color: var(--mantine-color-brand-2);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-block: var(--mantine-spacing-sm);
+}
+
+.navLink {
+  height: 40px;
+  padding-inline: var(--mantine-spacing-lg);
+  color: var(--mantine-color-brand-2);
+  border-left: 3px solid transparent;
+  border-radius: 0;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+
+  &[data-active] {
+    background: var(--mantine-color-brand-6);
+    border-left-color: var(--mantine-color-brand-4);
+    color: #fff;
+  }
+
+  &[data-active]:hover {
+    background: var(--mantine-color-brand-6);
+  }
+}
+
+.navLabel {
+  font-size: var(--mantine-font-size-md);
+}
+
+.footer {
+  padding-block: var(--mantine-spacing-xs);
+  border-top: 1px solid rgba(177, 218, 231, 0.14);
+}
+.footerButton {
+  display: flex;
+  align-items: center;
+  gap: var(--mantine-spacing-sm);
+  width: 100%;
+  height: 38px;
+  padding-inline: calc(var(--mantine-spacing-lg) + 3px);
+  color: var(--mantine-color-brand-2);
+  font-size: var(--mantine-font-size-md);
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+}
+
+.main {
+  background: var(--color-bg);
+}

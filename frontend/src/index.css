@@ -1,0 +1,26 @@
+@import './styles/tokens.css';
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+table,
+input[type='number'] {
+  font-variant-numeric: tabular-nums;
+}
